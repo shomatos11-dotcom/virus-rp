@@ -1,0 +1,67 @@
+@media (max-width: 640px) {
+    .hero-content {
+        padding: 1rem;
+    }
+
+    .max-w-md {
+        max-width: 100%;
+    }
+
+    h1,
+    h2 {
+        font-size: 2rem !important;
+    }
+
+    .collapse-title {
+        font-size: 1.1rem !important;
+    }
+
+    .footer-center {
+        padding: 2rem 0 !important;
+    }
+
+    .carousel img {
+        max-height: 220px;
+        object-fit: cover;
+    }
+
+    .container {
+        padding-left: 0.5rem !important;
+        padding-right: 0.5rem !important;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .navbar-end {
+        gap: 0.5rem;
+    }
+
+    .btn {
+        font-size: 0.95rem;
+        padding: 0.6rem 1rem;
+    }
+}
+
+@media (max-width: 1024px) {
+    .grid-cols-2 {
+        grid-template-columns: 1fr !important;
+    }
+
+    .collapse-content .card {
+        margin-bottom: 1rem;
+    }
+
+    .carousel img {
+        max-height: 300px;
+    }
+}
+
+/* Для больших экранов */
+@media (min-width: 1280px) {
+    .container {
+        max-width: 1200px;
+    }
+}
